@@ -1,0 +1,5 @@
+<div class="project-grid">
+  @for (project of projects; track project.name; let index = $index) {
+    <app-project-card [project]="project" [itemIndex]="index" />
+  }
+</div>

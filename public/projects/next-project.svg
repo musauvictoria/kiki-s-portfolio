@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 590" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="180" x2="735" y1="0" y2="590" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#E9E7DF"/>
+      <stop offset="1" stop-color="#D0D3D0"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#bg)" d="M0 0h900v590H0z"/>
+  <circle cx="694" cy="108" r="181" fill="#F8F7F1" fill-opacity=".55"/>
+  <circle cx="198" cy="499" r="237" fill="#8C9BA5" fill-opacity=".12"/>
+  <rect width="388" height="278" x="256" y="136" fill="#263B50" rx="3"/>
+  <rect width="350" height="240" x="275" y="155" fill="#F6F5EF" rx="2"/>
+  <path fill="#E5E8E4" d="M275 155h350v18H275z"/>
+  <circle cx="287" cy="164" r="2" fill="#9BA9AC"/>
+  <circle cx="295" cy="164" r="2" fill="#9BA9AC" fill-opacity=".7"/>
+  <circle cx="303" cy="164" r="2" fill="#9BA9AC" fill-opacity=".45"/>
+  <path stroke="#D8DDDA" d="M298 203h305M298 219h305M298 235h305M298 251h305M298 267h305M298 283h305M298 299h305M298 315h305M298 331h305M298 347h305M298 363h305"/>
+  <path stroke="#D8DDDA" d="M314 190v180M330 190v180M346 190v180M362 190v180M378 190v180M394 190v180M410 190v180M426 190v180M442 190v180M458 190v180M474 190v180M490 190v180M506 190v180M522 190v180M538 190v180M554 190v180M570 190v180M586 190v180"/>
+  <path stroke="#546D82" stroke-width="2" d="M316 328c26-20 38-54 66-53s31 39 61 24 30-73 63-75 38 49 81 25"/>
+  <circle cx="507" cy="224" r="4" fill="#546D82"/>
+  <path fill="#263B50" d="M225 414h450v9H225z"/>
+  <text x="242" y="496" fill="#34495D" font-family="Arial,sans-serif" font-size="12" letter-spacing="3">ROOM FOR THE NEXT IDEA</text>
+</svg>

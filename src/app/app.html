@@ -1,0 +1,277 @@
+<app-site-header />
+
+<main>
+  <section class="hero" id="home" aria-labelledby="hero-title">
+    <div class="hero-copy">
+      <p class="eyebrow hero-eyebrow"><span class="eyebrow-line"></span> SOFTWARE DEVELOPER · JKUAT</p>
+      <p class="hero-intro">Thoughtful code.<br />Useful things.</p>
+      <h1 id="hero-title">Kiki<br /><span>Victoria</span></h1>
+      <p class="hero-description">
+        I’m a Software Developer and a student at Jomo Kenyatta University of Agriculture and
+        Technology (JKUAT), passionate about building modern, functional and user-friendly digital
+        solutions.
+      </p>
+      <div class="hero-actions">
+        <a class="button button-light" href="#projects">
+          View my projects <span aria-hidden="true">↗</span>
+        </a>
+        <a class="text-link" href="#contact">Contact me <span aria-hidden="true">↗</span></a>
+      </div>
+      <p class="hero-location"><span aria-hidden="true">↳</span> Based in Kenya · Open to opportunities</p>
+    </div>
+
+    <div class="hero-portrait">
+      <div class="portrait-frame">
+        <img
+          [src]="profilePhotoUrl"
+          [alt]="profilePhotoSelected ? 'Selected profile photo of Kiki Victoria' : 'Illustrated portrait placeholder'"
+        />
+        <input
+          #profilePhotoInput
+          class="photo-file-input"
+          type="file"
+          accept="image/avif,image/gif,image/jpeg,image/png,image/webp"
+          aria-label="Choose a profile photo"
+          (change)="onProfilePhotoSelected($event)"
+        />
+        <button
+          class="portrait-upload"
+          type="button"
+          [attr.aria-label]="profilePhotoSelected ? 'Change profile photo' : 'Add profile photo'"
+          (click)="profilePhotoInput.click()"
+        >
+          <span aria-hidden="true">+</span>
+          {{ profilePhotoSelected ? 'Change photo' : 'Add photo' }}
+        </button>
+        <span class="portrait-index">FIG. 01 — K. VICTORIA</span>
+      </div>
+      @if (profilePhotoError) {
+        <p class="portrait-photo-error" role="status">{{ profilePhotoError }}</p>
+      }
+    </div>
+
+    <a class="scroll-cue" href="#about"><span></span> SCROLL TO EXPLORE</a>
+    <span class="hero-ordinal" aria-hidden="true">01 / 06</span>
+  </section>
+
+  <section class="section about-section" id="about" aria-labelledby="about-title">
+    <div class="section-shell about-layout">
+      <div class="section-label">
+        <span>01</span>
+        <span class="label-rule"></span>
+        <span>ABOUT</span>
+      </div>
+      <div class="about-copy">
+        <p class="eyebrow">A LITTLE ABOUT ME</p>
+        <h2 id="about-title">Curiosity is where<br />good work <em>begins.</em></h2>
+        <p class="lead">
+          I’m a software developer and a student at Jomo Kenyatta University of Agriculture and
+          Technology. I enjoy learning how things work, then using that understanding to make
+          digital experiences feel clear and genuinely useful.
+        </p>
+        <div class="about-details">
+          <article>
+            <span class="detail-number">01 / THE JOURNEY</span>
+            <h3>Learning by building</h3>
+            <p>
+              My path in software development is shaped by study, hands-on practice and the
+              satisfaction of turning a rough idea into something people can use.
+            </p>
+          </article>
+          <article>
+            <span class="detail-number">02 / WHAT MATTERS</span>
+            <h3>Useful, thoughtful tech</h3>
+            <p>
+              I’m interested in thoughtful problem-solving, accessible interfaces and the small
+              details that make a product feel intuitive.
+            </p>
+          </article>
+        </div>
+      </div>
+      <aside class="about-stamp" aria-label="Learning, making and improving">
+        <span>LEARN</span>
+        <span class="stamp-mark">✳</span>
+        <span>MAKE</span>
+        <span class="stamp-mark">✳</span>
+        <span>IMPROVE</span>
+      </aside>
+    </div>
+  </section>
+
+  <section class="section skills-section" id="skills" aria-labelledby="skills-title">
+    <div class="section-shell">
+      <div class="section-topline">
+        <div class="section-label section-label-light">
+          <span>02</span><span class="label-rule"></span><span>TOOLKIT</span>
+        </div>
+        <span class="section-aside">A growing set of tools, one project at a time.</span>
+      </div>
+      <div class="skills-heading">
+        <div>
+          <p class="eyebrow">SKILLS & TECHNOLOGIES</p>
+          <h2 id="skills-title">Tools I use<br />to <em>make things.</em></h2>
+        </div>
+        <p class="skills-intro">
+          The technologies I’m learning and working with. This list will keep growing as I do.
+        </p>
+      </div>
+      <div class="skills-grid">
+        @for (skill of skills; track skill.name) {
+          <article class="skill-card">
+            <span class="skill-mark" aria-hidden="true">{{ skill.mark }}</span>
+            <div>
+              <h3>{{ skill.name }}</h3>
+              <p>{{ skill.category }}</p>
+            </div>
+            <span class="skill-arrow" aria-hidden="true">↗</span>
+          </article>
+        }
+      </div>
+      <p class="skills-footnote"><span>+</span> Always learning. Always adding to the toolkit.</p>
+    </div>
+  </section>
+
+  <section class="section projects-section" id="projects" aria-labelledby="projects-title">
+    <div class="section-shell">
+      <div class="section-topline">
+        <div class="section-label">
+          <span>03</span><span class="label-rule"></span><span>SELECTED WORK</span>
+        </div>
+        <span class="section-aside">A few things I’m building and learning from.</span>
+      </div>
+      <div class="projects-heading">
+        <div>
+          <p class="eyebrow">PROJECTS</p>
+          <h2 id="projects-title">Ideas, made <em>real.</em></h2>
+        </div>
+        <p>Each project is a chance to learn something new and make it work a little better.</p>
+      </div>
+      <app-project-gallery />
+      <p class="projects-note">
+        <span class="note-mark">↳</span> More work is in progress. Repository and demo links will be
+        added as projects are published.
+      </p>
+    </div>
+  </section>
+
+  <section class="section journey-section" id="education" aria-labelledby="journey-title">
+    <div class="section-shell">
+      <div class="section-topline">
+        <div class="section-label">
+          <span>04</span><span class="label-rule"></span><span>THE JOURNEY</span>
+        </div>
+        <span class="section-aside">The places where I’m learning and putting ideas into practice.</span>
+      </div>
+      <div class="journey-layout">
+        <div class="journey-heading">
+          <p class="eyebrow">EDUCATION & EXPERIENCE</p>
+          <h2 id="journey-title">Grounded in<br /><em>learning.</em></h2>
+          <p>
+            A foundation in technology, with room to keep exploring, contributing and growing.
+          </p>
+          <a class="button button-outline" href="/Kiki-Victoria-CV.txt" download>
+            Download CV <span aria-hidden="true">↓</span>
+          </a>
+          <p class="cv-note">CV preview placeholder — replace with your latest PDF.</p>
+        </div>
+        <div class="journey-list">
+          <article class="journey-item">
+            <div class="journey-marker">01</div>
+            <div class="journey-content">
+              <p class="journey-type">EDUCATION · CURRENT</p>
+              <h3>Jomo Kenyatta University of Agriculture and Technology</h3>
+              <p class="journey-subtitle">Student · Diploma in Information Technology</p>
+              <p>
+                Building a strong academic foundation in information technology. Course milestones
+                and academic achievements can be added here.
+              </p>
+            </div>
+          </article>
+          <article class="journey-item">
+            <div class="journey-marker">02</div>
+            <div class="journey-content">
+              <p class="journey-type">PRACTICAL EXPERIENCE · CURRENT</p>
+              <h3>Software Developer Intern</h3>
+              <p class="journey-subtitle">JHUB Africa</p>
+              <p>
+                Gaining practical experience and contributing to the JHUB Innovation Support
+                project as part of a team.
+              </p>
+            </div>
+          </article>
+          <article class="journey-item journey-item-muted">
+            <div class="journey-marker">03</div>
+            <div class="journey-content">
+              <p class="journey-type">UP NEXT</p>
+              <h3>More milestones to come</h3>
+              <p>
+                Space for future projects, workshops and achievements as they happen.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact-section" id="contact" aria-labelledby="contact-title">
+    <div class="section-shell contact-shell">
+      <div class="section-topline">
+        <div class="section-label section-label-light">
+          <span>05</span><span class="label-rule"></span><span>GET IN TOUCH</span>
+        </div>
+        <span class="section-aside">New conversations are always welcome.</span>
+      </div>
+      <div class="contact-layout">
+        <div class="contact-copy">
+          <p class="eyebrow">LET’S MAKE SOMETHING GOOD</p>
+          <h2 id="contact-title">Have a good<br /><em>one in mind?</em></h2>
+          <p class="contact-intro">
+            I’d love to hear about opportunities, collaborations or an idea you’re working on.
+            Leave a note and let’s start there.
+          </p>
+          <a class="contact-email" [href]="'mailto:' + contactEmail">
+          {{ contactEmail }} <span aria-hidden="true">↗</span>
+          </a>
+          <div class="social-row">
+            <a href="https://github.com/musauvictoria" target="_blank" rel="noopener noreferrer">
+              GitHub <span aria-hidden="true">↗</span>
+            </a>
+            <a [href]="linkedinUrl" target="_blank" rel="noopener noreferrer">
+              LinkedIn · add profile link <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </div>
+        <form class="contact-form" (submit)="sendMessage($event)">
+          <label>
+            <span>Your name</span>
+            <input name="name" type="text" autocomplete="name" placeholder="How should I address you?" required />
+          </label>
+          <label>
+            <span>Email address</span>
+            <input name="email" type="email" autocomplete="email" placeholder="you@example.com" required />
+          </label>
+          <label>
+            <span>Subject</span>
+            <input name="subject" type="text" placeholder="What would you like to talk about?" required />
+          </label>
+          <label>
+            <span>Your message</span>
+            <textarea name="message" rows="4" placeholder="A little more about it..." required></textarea>
+          </label>
+          <button class="button button-light form-submit" type="submit">
+            Send a message <span aria-hidden="true">↗</span>
+          </button>
+          <p class="form-note" aria-live="polite">{{ formStatus }}</p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <a class="footer-wordmark" href="#home">K<span>V</span><i>.</i></a>
+  <p>Made with intention by Kiki Victoria.</p>
+  <p>© {{ currentYear }} · Designed to keep growing.</p>
+  <a class="back-to-top" href="#home">Back to top ↑</a>
+</footer>

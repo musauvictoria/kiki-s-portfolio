@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 590" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="120" x2="760" y1="0" y2="590" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#21344B"/>
+      <stop offset="1" stop-color="#101A27"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="0" x2="1" y1="0" y2="1">
+      <stop stop-color="#EEF0EA"/>
+      <stop offset="1" stop-color="#D9E0E2"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#bg)" d="M0 0h900v590H0z"/>
+  <circle cx="718" cy="111" r="189" fill="#7287A0" fill-opacity=".09"/>
+  <circle cx="153" cy="496" r="238" fill="#AEBBC7" fill-opacity=".055"/>
+  <rect width="585" height="376" x="157" y="106" fill="url(#panel)" rx="8"/>
+  <path fill="#192839" d="M157 114a8 8 0 0 1 8-8h569a8 8 0 0 1 8 8v35H157v-35Z"/>
+  <circle cx="180" cy="127" r="4" fill="#9BA9B7"/>
+  <circle cx="195" cy="127" r="4" fill="#9BA9B7" fill-opacity=".6"/>
+  <circle cx="210" cy="127" r="4" fill="#9BA9B7" fill-opacity=".35"/>
+  <rect width="106" height="277" x="157" y="149" fill="#E4E8E6"/>
+  <path fill="#304960" d="M181 176h53v5h-53z"/>
+  <path fill="#9AA8B0" d="M181 194h63v3h-63zM181 206h47v3h-47zM181 226h63v3h-63zM181 238h39v3h-39zM181 258h63v3h-63z"/>
+  <rect width="34" height="34" x="282" y="183" fill="#D6DEE0" rx="6"/>
+  <path fill="#304960" d="M294 201h10v2h-10zM298 197h2v10h-2z"/>
+  <rect width="34" height="34" x="335" y="183" fill="#DCE3E5" rx="6"/>
+  <path fill="#738BA1" d="M347 199h10v2h-10zM351 195h2v10h-2z"/>
+  <text x="282" y="246" fill="#25364A" font-family="Arial,sans-serif" font-size="21" font-weight="700">Innovation, supported.</text>
+  <text x="282" y="269" fill="#78848A" font-family="Arial,sans-serif" font-size="10">A thoughtful space for ideas to take shape.</text>
+  <rect width="392" height="82" x="282" y="292" fill="#F6F6F1" rx="4"/>
+  <rect width="55" height="55" x="298" y="306" fill="#D9E2E4" rx="3"/>
+  <path fill="#8499A9" d="m316 343 9-12 8 8 5-6 7 10h-29Z"/>
+  <rect width="177" height="6" x="370" y="309" fill="#576D80" rx="3"/>
+  <rect width="116" height="4" x="370" y="323" fill="#C5CCCD" rx="2"/>
+  <rect width="152" height="4" x="370" y="334" fill="#C5CCCD" rx="2"/>
+  <rect width="63" height="20" x="370" y="343" fill="#283F57" rx="2"/>
+  <text x="157" y="524" fill="#E5EBEF" font-family="Arial,sans-serif" font-size="13" letter-spacing="3">JHUB AFRICA · INNOVATION SUPPORT</text>
+</svg>

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 590" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="94" x2="800" y1="0" y2="590" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#DDE2E2"/>
+      <stop offset="1" stop-color="#BEC8CC"/>
+    </linearGradient>
+    <linearGradient id="card" x1="250" x2="650" y1="100" y2="480" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FBFAF6"/>
+      <stop offset="1" stop-color="#ECEDE8"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#bg)" d="M0 0h900v590H0z"/>
+  <circle cx="740" cy="96" r="176" fill="#fff" fill-opacity=".23"/>
+  <circle cx="139" cy="516" r="216" fill="#65798A" fill-opacity=".09"/>
+  <rect width="495" height="360" x="202" y="113" fill="#25364A" fill-opacity=".12" rx="7"/>
+  <rect width="495" height="360" x="194" y="104" fill="url(#card)" rx="7"/>
+  <path fill="#FBFAF6" d="M201 104h481a7 7 0 0 1 7 7v33H194v-33a7 7 0 0 1 7-7Z"/>
+  <circle cx="213" cy="124" r="4" fill="#C7CECD"/>
+  <circle cx="228" cy="124" r="4" fill="#C7CECD" fill-opacity=".7"/>
+  <rect width="105" height="3" x="546" y="123" fill="#A1A9A7" rx="1.5"/>
+  <path fill="#F0F1EC" d="M194 144h495v320H194z"/>
+  <text x="237" y="184" fill="#506275" font-family="Arial,sans-serif" font-size="9" letter-spacing="2">KIKI VICTORIA · DEVELOPER</text>
+  <text x="237" y="224" fill="#182634" font-family="Georgia,serif" font-size="31">Ideas into</text>
+  <text x="237" y="260" fill="#182634" font-family="Georgia,serif" font-size="31">thoughtful software.</text>
+  <path stroke="#6E8193" stroke-width="2" d="M237 281h52"/>
+  <text x="237" y="308" fill="#68747C" font-family="Arial,sans-serif" font-size="9">A portfolio for work, learning and what comes next.</text>
+  <rect width="80" height="24" x="237" y="332" fill="#263D55" rx="2"/>
+  <text x="249" y="348" fill="#F7F7F3" font-family="Arial,sans-serif" font-size="8">EXPLORE WORK ↗</text>
+  <rect width="153" height="208" x="481" y="181" fill="#D8DEDD" rx="72"/>
+  <circle cx="558" cy="261" r="46" fill="#B3BEC0"/>
+  <path fill="#738698" d="M492 362c9-44 32-66 66-66s58 22 67 66v6H492v-6Z"/>
+  <path fill="#30465B" d="M522 244c0-23 15-37 37-37 24 0 38 16 38 39-12-8-19-20-20-28-13 13-29 21-55 26Z"/>
+  <text x="194" y="512" fill="#263A4E" font-family="Arial,sans-serif" font-size="12" letter-spacing="3">A DIGITAL SPACE TO GROW</text>
+</svg>

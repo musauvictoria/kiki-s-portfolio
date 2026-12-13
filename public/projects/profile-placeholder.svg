@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 820" fill="none">
+  <defs>
+    <linearGradient id="backdrop" x1="88" x2="526" y1="0" y2="820" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#D9DAD3"/>
+      <stop offset="1" stop-color="#AEB7B8"/>
+    </linearGradient>
+    <linearGradient id="jacket" x1="194" x2="449" y1="404" y2="819" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#344A60"/>
+      <stop offset="1" stop-color="#1A2B3D"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#backdrop)" d="M0 0h640v820H0z"/>
+  <circle cx="451" cy="188" r="152" fill="#F2F1EA" fill-opacity=".29"/>
+  <path stroke="#42576C" stroke-opacity=".19" d="M31 0v820M609 0v820"/>
+  <path fill="#C5C6BD" d="M0 641c126-74 260-93 404-56 81 20 163 16 236-15v250H0V641Z"/>
+  <path fill="#24374B" d="M148 820c1-179 64-331 176-331 126 0 189 150 191 331H148Z"/>
+  <path fill="url(#jacket)" d="M103 820c8-172 65-291 166-321l57 101 59-101c102 31 157 151 165 321H103Z"/>
+  <path fill="#DFD9CB" d="m268 474 58 126 59-126-24-54h-70l-23 54Z"/>
+  <path fill="#8C6551" d="M269 396h115v99c0 42-25 72-57 72-33 0-58-31-58-72v-99Z"/>
+  <path fill="#996F59" d="M252 282c0-78 36-119 88-119 56 0 93 43 93 119v105c0 73-43 121-92 121-50 0-89-48-89-121V282Z"/>
+  <path fill="#263544" d="M243 304c-13-91 18-158 92-170 82-13 127 43 112 149-18-11-40-35-49-69-30 38-79 62-155 71v19Z"/>
+  <path fill="#263544" d="M252 299c-21 25-16 94-11 125-24-9-37-40-35-77 1-30 16-52 46-48ZM409 291c23 13 32 61 24 105 27-16 37-54 31-87-6-30-29-47-57-40l2 22Z"/>
+  <path stroke="#593F36" stroke-linecap="round" stroke-width="4" d="M292 337h21M354 337h20"/>
+  <path stroke="#49382F" stroke-linecap="round" stroke-width="3" d="M302 370c5 3 10 3 15 0M360 370c5 3 10 3 15 0"/>
+  <path stroke="#6D473E" stroke-linecap="round" stroke-width="4" d="M319 410c11 9 25 9 37 0"/>
+  <path stroke="#D8D5C9" stroke-opacity=".45" d="M324 607v213M347 607v213"/>
+  <text x="35" y="58" fill="#34495B" font-family="Arial,sans-serif" font-size="10" letter-spacing="2">PROFILE STUDY — 01</text>
+  <text x="37" y="772" fill="#F3F1E9" font-family="Georgia,serif" font-size="52">KV</text>
+</svg>

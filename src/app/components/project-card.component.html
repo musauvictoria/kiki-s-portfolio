@@ -1,0 +1,49 @@
+<article class="project-card">
+  <div class="project-image">
+    <img
+      [src]="project().image"
+      [alt]="project().imageAlt"
+      [attr.loading]="itemIndex() === 0 ? 'eager' : 'lazy'"
+    />
+    <span class="image-index" aria-hidden="true">0{{ itemIndex() + 1 }}</span>
+    <span class="image-arrow" aria-hidden="true">↗</span>
+  </div>
+
+  <div class="project-content">
+    <p class="project-eyebrow">{{ project().eyebrow }}</p>
+    <h3>{{ project().name }}</h3>
+    <p class="project-description">{{ project().description }}</p>
+    <ul class="technology-list" aria-label="Technologies used">
+      @for (technology of project().technologies; track technology) {
+        <li>{{ technology }}</li>
+      }
+    </ul>
+    <div class="project-links">
+      @if (project().demoUrl || project().githubUrl) {
+        <a
+          [href]="project().demoUrl || project().githubUrl"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          View Project <span aria-hidden="true">↗</span>
+        </a>
+      } @else {
+        <span class="link-placeholder" aria-disabled="true">View Project · coming soon</span>
+      }
+      @if (project().githubUrl) {
+        <a [href]="project().githubUrl" target="_blank" rel="noopener noreferrer">
+          Repository <span aria-hidden="true">↗</span>
+        </a>
+      } @else {
+        <span class="link-placeholder">Repository to be added</span>
+      }
+      @if (project().demoUrl) {
+        <a [href]="project().demoUrl" target="_blank" rel="noopener noreferrer">
+          Live preview <span aria-hidden="true">↗</span>
+        </a>
+      } @else {
+        <span class="link-placeholder">Live demo to be added</span>
+      }
+    </div>
+  </div>
+</article>
